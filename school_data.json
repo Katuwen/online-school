@@ -1,0 +1,177 @@
+{
+    "students": [
+        {
+            "id": "S_1",
+            "name": "артём",
+            "email": "пворицвц",
+            "courses_history": []
+        },
+        {
+            "id": "S_2",
+            "name": "Иван",
+            "email": "ivaaaan",
+            "courses_history": []
+        },
+        {
+            "id": "S_3",
+            "name": "Иван Иванов",
+            "email": "ivan@mail.ru",
+            "courses_history": []
+        },
+        {
+            "id": "S_4",
+            "name": "Мария Сидорова",
+            "email": "maria@mail.ru",
+            "courses_history": []
+        },
+        {
+            "id": "S_5",
+            "name": "Вадим",
+            "email": "vadik@mail.ru",
+            "courses_history": []
+        },
+        {
+            "id": "S_6",
+            "name": "Слава",
+            "email": "slavik@mail.ru",
+            "courses_history": []
+        },
+        {
+            "id": "S_7",
+            "name": "Олег",
+            "email": "Олег@may",
+            "courses_history": [
+                {
+                    "course_id": "C_3",
+                    "course_title": "Програмистская рутина для начинающих",
+                    "date_completed": "2026-06-05",
+                    "average_grade": 67.0,
+                    "total_assignments_graded": 1
+                }
+            ]
+        }
+    ],
+    "teachers": [
+        {
+            "id": "T_1",
+            "name": "к",
+            "specialization": "п"
+        },
+        {
+            "id": "T_2",
+            "name": " Анна Петрова",
+            "specialization": "Python Backend"
+        },
+        {
+            "id": "T_3",
+            "name": "Алексей",
+            "specialization": "JavaScript"
+        },
+        {
+            "id": "T_4",
+            "name": "Олегович",
+            "specialization": "Простая рутина"
+        }
+    ],
+    "courses": [
+        {
+            "id": "C_1",
+            "title": "Основы Python",
+            "topic": "Программирование",
+            "teacher_id": "T_1",
+            "status": "завершён",
+            "students_ids": [],
+            "modules": [
+                {
+                    "id": "M_1",
+                    "title": "Введение в синтаксис",
+                    "lessons": [
+                        {
+                            "id": "L_1",
+                            "title": "Переменные и типы данных",
+                            "assignments": [
+                                {
+                                    "id": "A_1",
+                                    "title": "Домашняя работа №1",
+                                    "grades": {}
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "M_2",
+                    "title": "Циклы и условия",
+                    "lessons": [
+                        {
+                            "id": "L_1",
+                            "title": "Цикл for",
+                            "assignments": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "C_2",
+            "title": "JavaScript для начинающих",
+            "topic": "Основы JavaScript",
+            "teacher_id": "T_3",
+            "status": "завершён",
+            "students_ids": [],
+            "modules": [
+                {
+                    "id": "M_1",
+                    "title": "Переменные",
+                    "lessons": [
+                        {
+                            "id": "L_1",
+                            "title": "Создание переменных",
+                            "assignments": [
+                                {
+                                    "id": "A_1",
+                                    "title": "Проверка создания переменных",
+                                    "grades": {
+                                        "S_5": 80,
+                                        "S_6": 73
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "C_3",
+            "title": "Програмистская рутина для начинающих",
+            "topic": "Запуск кода",
+            "teacher_id": "T_4",
+            "status": "завершён",
+            "students_ids": [
+                "S_7"
+            ],
+            "modules": [
+                {
+                    "id": "M_1",
+                    "title": "начало работы с кодом",
+                    "lessons": [
+                        {
+                            "id": "L_1",
+                            "title": "Как запустить код?",
+                            "assignments": [
+                                {
+                                    "id": "A_1",
+                                    "title": "Домашка по рутине",
+                                    "grades": {
+                                        "S_7": 67
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
